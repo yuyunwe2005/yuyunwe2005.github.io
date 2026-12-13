@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+     <link rel="stylesheet" href="bootstrap/bootstrap-6.0.0-alpha.2-dist/css/bootstrap.min.css">
+    <script src="bootstrap/bootstrap-6.0.0-alpha.2-dist/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-12 md:offset-2 md:col-8 lg:offset-3 lg:col-6">
+                <form action="">
+                    <div class="mb-5">
+                        <label for="photo" class="form-label">Photo</label>
+                        <input type="file" name="photo" id="photo" class="form-control">
+                    </div>
+                     <div class="mb-5">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" name="name" id="name" class="form-control">
+                    </div>
+                     <div class="mb-5">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" name="email" id="email" class="form-control">
+                    </div>
+                     <div class="mb-5">
+                        <label for="pone" class="form-label">Phone</label>
+                        <input type="number" name="phone" id="phone" class="form-control">
+                    </div>
+
+                     <div class="mb-5">
+                        <label for="genter" class="form-label">Genter</label>
+                        <div class="d-flex gap-4">
+                            <div class="form-field">
+                                <input type="radio" name="genter" id="male" class="radio" value="Male">
+                                <label for="male">Male</label>
+                            </div>
+                            <div class="form-field">
+                                <input type="radio" name="genter" id="male" class="radio" value="Female">
+                                <label for="female">Female</label>
+                            </div>
+
+                        </div>
+                        
+                    </div>
+                    <div class="mb-5">
+                        <div class="form-field">
+                            <input type="checkbox" class="check" id="reading" name="hobbies">
+                            <label for="reading">Reading</label>
+                        </div>
+                         <div class="form-field">
+                            <input type="checkbox" class="check" id="dancing" name="hobbies">
+                            <label for="dancing">dancing</label>
+                        </div>
+                         <div class="form-field">
+                            <input type="checkbox" class="check" id="traving" name="hobbies">
+                            <label for="traving">Traving</label>
+                        </div>
+                         <div class="form-field">
+                            <input type="checkbox" class="check" id="drawing" name="hobbies">
+                            <label for="drawing">Drawing</label>
+                        </div>
+                         <div class="form-field">
+                            <input type="checkbox" class="check" id="swimming" name="hobbies">
+                            <label for="swimming">Swimming</label>
+                        </div>
+                    </div>
+                    <div class="form-field mb-5">
+                        <label for="education">Education</label>
+                        <select name="" id="" class="form-control">
+                            <option value="">First Year</option>
+                            <option value="">Second Year</option>
+                            <option value="">Third Year</option>
+                            <option value="">Fouth Year</option>
+                        </select>
+
+                    </div>
+                    <div class="mb-5">
+                        <label for="address" class="form-label">Address</label>
+                        <textarea name="address" id="address" class="form-control"></textarea>
+                    </div>
+                    <button type="submit" class="btn-solid theme-success float-end">Register</button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
