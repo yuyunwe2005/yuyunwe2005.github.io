@@ -1,0 +1,27 @@
+@font-face {
+    font-family:oswal ;
+    src: url(../font/Oswald/Oswald-VariableFont_wght.ttf);
+}
+*{
+    font-family: oswal;
+}
+.nav-hover:hover{
+    color: red;
+}
+.page_active{
+    color: red;
+}
+/* start carousel */
+.carousel_img{
+    filter: brightness(70%);
+    height: 65vh;
+    object-fit: cover;
+}
+.carousel_flex{
+    display: flex;
+    justify-content: space-around;
+}
+.carousel_content{
+    left: 10%;
+}
+/* end carousel */
