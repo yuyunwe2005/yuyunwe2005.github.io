@@ -16,6 +16,20 @@
 .nav_icon{
     color: #c00024;
 }
+.nav_ul{
+    margin-left: 50px;
+}
+.nav_hover:hover{
+    border: 1px solid ;
+    border-radius: 25px;
+    background-color: rgba(192,0, 0,0.1);
+    color: #fff
+    
+}
+
+ .active{
+    color: #c00024;
+} 
 /* end nav  */
 /* start carousel */
 .carousel_img{
@@ -79,8 +93,21 @@
 
 /* end category  */
 /* start Collection */
-.col_lg3{
-    /* flex: 0 0 auto; */
-    width: 25%;
+.icon_color{
+    color: gold;
+}
+.card{
+    margin: 0 auto;
 }
 /* End Collection */
+/*start arrival */
+.arrival{
+    display: grid;
+    gap: 10px;
+}
+/* end arrival */
+/* start footer  */
+
+/* Footer Fix */
+
+/* end footer  */
