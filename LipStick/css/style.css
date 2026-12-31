@@ -144,7 +144,43 @@
     min-height:120vh ;
     
 }
-
+.rawApple_color{
+    background-color: #b53848;
+}
+.weekend_color{
+    background-color:#9f5556 ;
+}
+.shy_color{
+    background-color:#d1677f ;
+}
+.youth_color{
+    background-color:#cb665b ;
+}
+.H01_color{
+    background-color:#eb3687 ;
+}
+.H03_color{
+    background-color:#e85d3f ;
+}
+.H04_color{
+    background-color:#f40000 ;
+}
+.H06_color{
+    background-color: #c00024;
+}
+.Hc1_color{
+    background-color:#eb3687 ;
+}
+.Hc2_color{
+    background-color: #ff5646;
+}
+.Hc3_color{
+    background-color: #de172e;
+}
+.Hc4_color{
+    background-color: #ab0409;
+}
+/* End detail  */
 .deil_card:hover{
     transform: translateY(-10px);
     transition-duration: .3s;
