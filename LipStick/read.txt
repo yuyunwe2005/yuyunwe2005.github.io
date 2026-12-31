@@ -748,3 +748,93 @@
 </body>
 
 </html>    
+
+
+
+        <h1>Send a Message</h1>
+
+<section class="contact-section">
+
+    <!-- Left Column -->
+    <div class="contact-form">
+        <form>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Phone (optional)</label>
+                    <input type="tel" placeholder="+95 9 000 000000">
+                </div>
+
+                <div class="form-group">
+                    <label>Subject</label>
+                    <select>
+                        <option>General Inquiry</option>
+                        <option>Product Inquiry</option>
+                        <option>Order Support</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Message</label>
+                <textarea rows="5"
+                placeholder="Tell us how we can help"></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <!-- Right Column -->
+    <div class="contact-info">
+
+        <h3>ⓘ Quick Contact</h3>
+
+        <div class="info-item">
+            <div class="info-icon">☎</div>
+            <div>
+                <h4>Call Us</h4>
+                <p>09-123456789</p>
+                <p>09-987654321</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">✉</div>
+            <div>
+                <h4>Email</h4>
+                <p>yourshop@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+                <h4>Our Location</h4>
+                <p>Yangon, Myanmar</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">◷</div>
+            <div>
+                <h4>Opening Hours</h4>
+                <p>Monday - Saturday</p>
+                <p>9:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+        

@@ -36,11 +36,11 @@
         </div>
         <div class="drawer-body mb-2 md:mb-0">
           <ul class="nav navbar-nav me-auto nav_ul">
-            <li class="nav-item">
-              <a class="nav-link  fw-bold " aria-current="page" href="#">Home</a>
+            <li class="nav-item nav_hover">
+              <a class="nav-link  fw-bold page_active" aria-current="page" href="#">Home</a>
             </li>
 
-            <li class="nav-item">
+            <li class="nav-item nav_hover">
               <button class="nav-link fw-bold " type="button" data-bs-toggle="menu" aria-expanded="false">
                 Categories
                 <i class="fa-solid fa-chevron-down"></i>
@@ -53,27 +53,34 @@
                 <a class="menu-item" href="#">Romand</a>
               </div>
             </li>
-            <li class="nav-item">
+            <li class="nav-item nav_hover">
               <a class="nav-link fw-bold " href="#">Shop</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link fw-bold " aria-disabled="true">Promotion</a>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold " href="promotion.html">Promotion</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item nav_hover">
               <a class="nav-link fw-bold " href="#">About us</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item nav_hover">
               <a class="nav-link fw-bold " href="#">Contact</a>
             </li>
           </ul>
           <div>
-            <button type="button" class="btn-solid rounded-circle heart me-5">
-              <i class="fa-solid fa-heart nav_icon"></i>
+            <button type="button" class="btn-solid rounded-circle heart me-5 position-relative">
+              <a href="" class=""><i class="fa-solid fa-heart nav_icon"></i>
+                <span class="position-absolute top-0 start-100 translate-middle
+                              badge rounded-pill theme-danger">1</span>
+              </a>
             </button>
-            <button type="button" class="btn-solid rounded-circle heart me-10">
-              <i class="fa-solid fa-cart-shopping nav_icon"></i>
+            <button type="button" class="btn-solid rounded-circle heart me-10 position-relative">
+              <a href=""><i class="fa-solid fa-cart-shopping nav_icon"></i>
+                <span class="position-absolute top-0 start-100 translate-middle
+                              badge rounded-pill theme-danger">0</span>
+              </a>
             </button>
           </div>
+
         </div>
       </dialog>
     </div>
@@ -85,39 +92,43 @@
       <div class="carousel-item active position-relative">
         <img src="images/ban4.jpg" class="d-block w-100 carousel_img" alt="...">
         <div class="position-absolute top-50 translate-middle-y carousel_content">
+          <h1>New Year Promotion</h1>
+          <h4 class="mb-5">Limit Time Offer!</h4>
           <h4 class="fg-danger mb-5 fw-bold">Special Discount for Students</h4>
-            <h2 class="logo_color fw-bold">50% Off</h2>
-            <p class="logo_color">Show your vail student ID and enjoy 50%
-                off your purchase.
-            </p>
+          <h2 class="logo_color fw-bold">50% Off</h2>
+          <p class="logo_color fs-lg">Show your vail student ID and enjoy 50%
+            off your purchase.
+          </p>
 
-            <div>
-              <a href="" class="btn-solid theme-danger">Buy Now</a>
-            </div>
+          <div>
+            <a href="" class="btn-solid theme-danger">Buy Now</a>
+          </div>
         </div>
       </div>
       <div class="carousel-item position-relative">
         <img src="images/ban7.webp" class="d-block w-100 carousel_img" alt="...">
-         <div class="position-absolute top-50 translate-middle-y carousel_content">
+        <div class="position-absolute top-50 translate-middle-y carousel_content">
+          <h1>New Year Promotion</h1>
+          <h4 class="mb-5">Limit Time Offer!</h4>
           <h4 class="logo_color mb-5 fw-bold">Special Discount for Everyone</h4>
-            <h2 class="logo_color fw-bold">30% Off</h2>
-            <p class="logo_color">Enjoy 30% off on all Lipstick products. Shop
-                your favorite shades for less!
-            </p>
+          <h2 class="logo_color fw-bold">30% Off</h2>
+          <p class="logo_color fs-lg">Enjoy 30% off on all Lipstick products. Shop
+            your favorite shades for less!
+          </p>
 
-            <div>
-              <a href="" class="btn-solid theme-danger">Buy Now</a>
-            </div>
+          <div>
+            <a href="" class="btn-solid theme-danger">Buy Now</a>
+          </div>
         </div>
       </div>
-      
+
     </div>
     <div class="carousel-overlay-controls">
       <div class="carousel-indicators">
         <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true"
           aria-label="Slide 1"></button>
         <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        
+
       </div>
       <div>
         <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample"
@@ -134,233 +145,250 @@
 
     </div>
   </div>
-  <!-- end carousel  --> 
-   <!-- start Promotion  -->
+  <!-- end carousel  -->
+  <!-- start Promotion  -->
   <div class="container my-6 lg:pt-12">
-    <div class="text-center mb-12">
-      <h2 class="fw-bold text-uppercase">Our <span class="logo_color">Promotion</span></h2>
-      <div class="title_underline"></div>
-      <p>Discover our latest deals and discounts just for you.</p>
-    </div>
-    <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4">
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/bellakiss1.jpg" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
-            </div>
-            <!-- detail + shop cart  -->
-            <div>
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
-            </div>
-          </div>
+        <div class="text-center mb-12">
+            <h2 class="fw-bold text-uppercase">Our <span class="logo_color">Promotion</span></h2>
+            <div class="title_underline"></div>
+            <p class="fs-lg">Get your favorite lipstick at special prices.Don't miss our
+                exciting offers!
+            </p>
         </div>
-      </div>
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/H_cloud_01.jpeg" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
+        <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4 mb-7 product-item">
+            <div class="col mb-7 d-grid gap-5">
+                <div class="card shadow " style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart logo_color"></i>
+                        </button>
+                        <img src="images/bellakiss1.jpg" class="card-img" alt="...">
+                        <h5 class="mt-2 mb-0">Bella Let's Kiss Matte - <span class="logo_color">Chilli</span></h5>
+                        
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">18,200 Ks</a> 12,700 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">18,200 Ks</a> 9,100 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+
+                        <!-- detail + shop cart  -->
+                        <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <!-- detail + shop cart  -->
-            <div>
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
+            <div class="col mb-7 d-grid gap-5">
+                <div class="card shadow" style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart "></i>
+                        </button>
+                        <img src="images/bella_cofidence.jpg" class="card-img" alt="...">
+                        <h5 class="mt-2 mb-0">Bella Blur Tint - <span class="logo_color">Confidence</span></h5>
+                        
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">18,750 Ks</a> 13,100 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">18,750 Ks</a> 9,300 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+                        <!-- detail + shop cart  -->
+                         <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
             </div>
-          </div>
+            <div class="col mb-7 d-grid gap-5">
+                <div class="card shadow" style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart logo_color"></i>
+                        </button>
+                        <img src="images/H_jellylip_06.jpeg" class="card-img" alt="...">
+                        <h5 class="mt-2 mb-0">Hearty Heart Jelly Lip - <span class="logo_color">#06 Cranberry</span></h5>
+                        
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">9,500 Ks</a> 6,700 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">9,500 Ks</a> 4,800 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+                        <!-- detail + shop cart  -->
+                         <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-7 d-grid gap-5 ">
+                <div class="card shadow" style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart logo_color"></i>
+                        </button>
+                        <img src="images/H_cloud_rubbyBoo.jpeg" class="card-img" alt="...">
+                        <h5 class="mt-2 mb-0">Hearty Heart Cloud Lippe- <span class="logo_color">#02 Rubby Boo</span></h5>
+                        
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">18,200 Ks</a> 12,700 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">18,200 Ks</a> 9,700 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+                        <!-- detail + shop cart  -->
+                         <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/R_darkCoconut_17.jpg" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
+        <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4 mb-7 product-item">
+            <div class="col mb-7 d-grid gap-5">
+                <div class="card shadow" style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart logo_color"></i>
+                        </button>
+                        <img src="images/novo_Lipmud_214.jpeg" class="card-img" alt="...">
+                        <h5 class="mt-2 mb-6">Novo Velvet Lip Mud - <span class="logo_color">#214</span>
+                        </h5>
+                        
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">7,500 Ks</a> 5,300 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">7,500 Ks</a> 3,800 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+                        <!-- detail + shop cart  -->
+                         <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <!-- detail + shop cart  -->
-            <div>
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
+            <div class="col mb-7 d-grid gap-5">
+                <div class="card shadow" style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart logo_color"></i>
+                        </button>
+                        <img src="images/novo_velvet_58.jpeg" class="card-img" alt="...">
+                        <h5 class="mt-2 mb-0">Novo Jelly Lip Mud - <span class="logo_color">#58 Maroon</span>
+                        </h5>
+                        
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">7,500 Ks</a> 5,300 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">7,500 Ks</a> 3,800 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+                        <!-- detail + shop cart  -->
+                         <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
+            <div class="col mb-7 d-grid gap-5">
+                <div class="card shadow" style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart logo_color"></i>
+                        </button>
+                        <img src="images/R_darkCoconut_17.jpg" alt="...">
+                        <h5 class="mt-2 mb-0">Romand Juicy Lasting Tint - <span class="logo_color">#17 Dark Coconut</span>
+                        </h5>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">26,000 Ks</a> 18,200 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">26,000 Ks</a> 13,000 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+                        <!-- detail + shop cart  -->
+                         <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-7 d-grid gap-5 ">
+                <div class="card shadow" style="width: 18rem;">
+                    <div class="card-body position-relative">
+                        <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
+                            <i class="fa-solid fa-heart logo_color"></i>
+                        </button>
+                        <img src="images/R_currantJam_08.jpeg" class="card-img" alt="...">
+                        <h5 class="mt-2 mb-0">Romand Blur Tint - <span class="logo_color">#08 Currant Jam</span>
+                        </h5>
+                        
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">25,000 Ks</a> 17,500 Ks
+                            <span class="badge theme-danger m-3">30%</span>
+                        </p>
+                        <p>Price- <a href="" class="text-decoration-line-through theme-danger">25,000 Ks</a> 12,500 Ks
+                            <span class="badge theme-danger m-3">50%</span>
+                        </p>
+                        <!-- detail + shop cart  -->
+                         <div>
+                            <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-circle-info me-2"></i> Details
+                            </a>
+                            <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
+                                <i class="fa-solid fa-cart-shopping me-2"></i> Add
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/R_cherryBomb_07.avif" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
-            </div>
-            <!-- detail + shop cart  -->
-            <div>
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/bellakiss2.jpg" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
-            </div>
-            <!-- detail + shop cart  -->
-            <div>
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/H_jellylip_04.jpg" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
-            </div>
-            <!-- detail + shop cart  -->
-            <div>
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/R_currantJam_08.jpeg" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
-            </div>
-            <!-- detail + shop cart  -->
-            <div>
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col mb-5">
-        <div class="card position-relative service_card shadow">
-          <span class="badge theme-danger position-absolute top-0 start-0 m-3">-20%</span>
-          <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
-            <i class="fa-solid fa-heart logo_color"></i>
-          </button>
-          <img src="images/H_cloud_02.jpeg" alt="" class="card-img-top">
-          <div class="card-body text-center">
-            <h5 class="fs-lg">Levi's Polo T-Shirt</h5>
-            <!-- price -->
-            <div>
-              <span class="fw-bold logo_color fs-lg">$ 250</span>
-              <span class="text-decoration-line-through text-muted ms-2 fs-sm">$ 300</span>
-            </div>
-            <!-- detail + shop cart  -->
-            <div class="d-inline">
-              <a href="" class="btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-circle-info me-2"></i> Details
-              </a>
-              <a href="" class="btn-solid theme-danger btn-sm rounded-pill mx-2 px-4">
-                <i class="fa-solid fa-cart-shopping me-2"></i> Add
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
 
     </div>
-  </div>
   <!-- end Promotion  -->
   <!-- start category  -->
   <div class="container my-6 lg:pt-13 mb-12">
     <div class="my-12">
       <h2 class="fw-bold text-uppercase">Our <span class="logo_color">Category</span></h2>
       <div class="left_underline my-5"></div>
-      <p>Discover our latest deals and discounts just for you.</p>
+      <p class="fs-lg">Find the perfect finish for every occasion.</p>
     </div>
 
     <div class="row row-cols-1 md:row-cols-2 lg:row-cols-3">
@@ -369,8 +397,8 @@
           <img src="images/bellakissband.jpg" alt="" class="rounded category_img">
 
           <div class="position-absolute top-50 start-50 translate-middle">
-            <h4 class="fg-white fw-bold category_title">Best Collection <br> Bella</h4>
-            <a href="product.html" class="btn-solid theme-danger">
+            <h4 class="fg-white fw-bold category_title">Bella's <br> Best Collection</h4>
+            <a href="shop.html" class="btn-solid theme-danger">
               <i class="fa-solid fa-bag-shopping me-2"></i> Shop
             </a>
           </div>
@@ -381,8 +409,8 @@
           <img src="images/novo_category.jpeg" alt="" class="rounded category_img">
 
           <div class="position-absolute top-50 start-50 translate-middle">
-            <h4 class="fg-white fw-bold category_title">Best Collection <br> For Women</h4>
-            <a href="product.html" class="btn-solid theme-danger">
+            <h4 class="fg-white fw-bold category_title">Novo's <br> Best Collection</h4>
+            <a href="page4.html" class="btn-solid theme-danger">
               <i class="fa-solid fa-bag-shopping me-2"></i> Shop
             </a>
           </div>
@@ -393,7 +421,7 @@
           <img src="images/R_catagory.jpeg" alt="" class="rounded category_img">
 
           <div class="position-absolute top-50 start-50 translate-middle">
-            <h4 class="fg-white fw-bold category_title">Best Collection <br> Novo</h4>
+            <h4 class="fg-white fw-bold category_title">Romand's <br> Best Collection</h4>
             <a href="product.html" class="btn-solid theme-danger">
               <i class="fa-solid fa-bag-shopping me-2"></i> Shop
             </a>
@@ -405,7 +433,7 @@
           <img src="images/H_category.jpg" alt="" class="rounded category_img">
 
           <div class="position-absolute top-50 start-50 translate-middle">
-            <h4 class="fg-white fw-bold category_title">Best Collection <br> Hearty Heart</h4>
+            <h4 class="fg-white fw-bold category_title">Hearty Heart's <br> Best Collection</h4>
             <a href="product.html" class="btn-solid theme-danger">
               <i class="fa-solid fa-bag-shopping me-2"></i> Shop
             </a>
@@ -417,7 +445,7 @@
           <img src="images/3ce_category.webp" alt="" class="rounded category_img">
 
           <div class="position-absolute top-50 start-50 translate-middle">
-            <h4 class="fg-white fw-bold category_title">Best Collection <br> 3CE</h4>
+            <h4 class="fg-white fw-bold category_title">3CE's <br> Best Collection</h4>
             <a href="product.html" class="btn-solid theme-danger">
               <i class="fa-solid fa-bag-shopping me-2"></i> Shop
             </a>
@@ -426,217 +454,218 @@
       </div>
     </div>
   </div>
-<!-- end category  -->
-   <!-- stary service -->
-    <div class="container my-6 lg:pt-12 mb-12 mt-12">
-      <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4">
-        <div class="col mb-5 ">
-          <div class="card service_card">
-            <div class="card-body text-center">
-              <div
-                class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
-                <i class="fa-solid fa-truck-fast fa-2xl"></i>
-              </div>
-              <h4 class="fw-bold">Fast Delivery</h4>
-              <p>Quick and safe delivery to your door.</p>
+  <!-- end category  -->
+  <!-- stary service -->
+  <div class="container my-6 lg:pt-12 mb-12 mt-12">
+    <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4">
+      <div class="col mb-5">
+        <div class="card service_card">
+          <div class="card-body text-center">
+            <div
+              class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
+              <i class="fa-solid fa-truck-fast fa-2xl"></i>
             </div>
-          </div>
-        </div>
-        <div class="col mb-5">
-          <div class="card service_card">
-            <div class="card-body text-center">
-              <div
-                class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
-                <i class="fa-solid fa-headset fa-2xl"></i>
-              </div>
-              <h4 class="fw-bold">24/7 Support</h4>
-              <p>Always to help your questions and orders. </p>
-            </div>
-          </div>
-        </div>
-        <div class="col mb-5">
-          <div class="card service_card">
-            <div class="card-body text-center">
-              <div
-                class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
-                <i class="fa-solid fa-palette fa-2xl"></i>
-              </div>
-              <h4 class="fw-bold">Find Your Shade</h4>
-              <p>Find your perfect lip shade.</p>
-            </div>
-          </div>
-        </div>
-        <div class="col mb-5">
-          <div class="card service_card">
-            <div class="card-body text-center">
-              <div
-                class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
-                <i class="fa-solid fa-percent fa-2xl"></i>
-              </div>
-              <h4 class="fw-bold">Student Discount</h4>
-              <p>Special Discount for student.</p>
-            </div>
+            <h4 class="fw-bold">Fast Delivery</h4>
+            <p>Fast and safe delivery to door.</p>
           </div>
         </div>
       </div>
-    </div>
-    <!-- end service  -->
-     <!--Start Featured Collection -->
-
-    <div class="container my-6 lg:pt-12 mb-12">
-      <div class="text-center">
-        <h2 class="fw-bold text-uppercase">Featured <span class="logo_color">Collection</span></h2>
-        <div class="title_underline"></div>
-        <p>Discover our latest deals and discounts just for you.</p>
-      </div>
-      <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4">
-        <div class="col mb-5">
-          <div class="card shadow" style="width: 18rem;">
-            <div class="card-body position-relative">
-              <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
-              <img src="images/3ce_shy.jpg" class="card-img" alt="...">
-              <h5 class="mt-2 mb-0">3CE glow LipStick-SHY</h5>
-              <div class="d-inline icon_color">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <p> <span>Price: </span>50000 K</p>
+      <div class="col mb-5">
+        <div class="card service_card">
+          <div class="card-body text-center">
+            <div
+              class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
+              <i class="fa-solid fa-headset fa-2xl"></i>
             </div>
-          </div>
-        </div>
-        <div class="col mb-5 ">
-          <div class="card shadow" style="width: 18rem;">
-            <div class="card-body position-relative">
-              <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
-              <img src="images/R_grapeBomb_21.jpg" class="card-img" alt="...">
-              <h5 class="mt-2 mb-0">Image within the body</h5>
-              <div class="d-inline icon_color">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <p> <span>Price: </span>50000 K</p>
-            </div>
-          </div>
-        </div>
-        <div class="col mb-5 ">
-          <div class="card shadow" style="width: 18rem;">
-            <div class="card-body position-relative">
-              <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
-              <img src="images/novo_Lipmud_214.jpeg" class="card-img" alt="...">
-              <h5 class="mt-2 mb-0">Image within the body</h5>
-              <div class="d-inline icon_color">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <p> <span>Price: </span>50000 K</p>
-            </div>
-          </div>
-        </div>
-        <div class="col mb-5 ">
-          <div class="card shadow" style="width: 18rem;">
-            <div class="card-body position-relative">
-              <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
-              <img src="images/bellakiss2.jpg" class="card-img" alt="...">
-              <h5 class="mt-2 mb-0">Image within the body</h5>
-               <div class="d-inline icon_color">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <p> <span>Price: </span>50000 K</p>
-            </div>
+            <h4 class="fw-bold">24/7 Support</h4>
+            <p>We are ready to help you. </p>
           </div>
         </div>
       </div>
-    </div>
-    <!-- End Feature Collection  -->    
-
- <!-- start footer -->
-<footer class="footer bg-black fg-white w-100 pt-10 pb-6 mt-12">
-  <div class="container">
-    <div class="row">
-      
-      <!-- Brand / About -->
-      <div class="col-12 md:col-4 mb-4 ">
-        <a href="#" class="d-inline-block mb-3">
-          <img src="images/logo.png" alt="LipStick Logo" width="100" height="80">
-        </a>
-        <p class="text-secondary small">
-          Beauty made affordable. Discover trending lip shades from Bella, 3CE, Hearty Heart, Novo, and Romand.
-        </p>
-        <div class="d-flex gap-3 mt-3">
-          <a href="#" class="social_icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" class="social_icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" class="social_icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-          <a href="#" class="social_icon" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+      <div class="col mb-5 ">
+        <div class="card service_card">
+          <div class="card-body text-center">
+            <div
+              class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
+              <i class="fa-solid fa-palette fa-2xl"></i>
+            </div>
+            <h4 class="fw-bold">Find Your Shade</h4>
+            <p>Find your perfect lip shade.</p>
+          </div>
         </div>
       </div>
-
-      <!-- Quick Links -->
-      <div class="col-6 md:col-2 mb-4">
-        <h5 class="fw-bold text-uppercase mb-3 logo_color">Quick Links</h5>
-        <ul class="list-unstyled footer_links">
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Home</a></li>
-          <li class="mb-2 "><a href="#" class="text-decoration-none fg-white">Shop</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Promotion</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">About Us</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Contact</a></li>
-        </ul>
+      <div class="col mb-5">
+        <div class="card service_card">
+          <div class="card-body text-center">
+            <div
+              class="bg-danger fg-white mb-5 d-flex align-items-center justify-content-center service_icon rounded-circle">
+              <i class="fa-solid fa-percent fa-2xl"></i>
+            </div>
+            <h4 class="fw-bold">Student Discount</h4>
+            <p>Special Discount for student.</p>
+          </div>
+        </div>
       </div>
-
-      <!-- Categories -->
-      <div class="col-6 md:col-3 mb-4">
-        <h5 class="fw-bold text-uppercase mb-3 logo_color">Categories</h5>
-        <ul class="list-unstyled footer_links">
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Bella</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">3CE</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Hearty Heart</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Novo</a></li>
-          <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Romand</a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="col-6 md:col-3 mb-4">
-        <h5 class="fw-bold text-uppercase mb-3 logo_color">Contact Us</h5>
-        <ul class="list-unstyled text-secondary small ">
-          <li class="mb-2">
-            <i class="fa-solid fa-location-dot me-2 logo_color"></i> Yangon, Myanmar
-          </li>
-          <li class="mb-2">
-            <i class="fa-solid fa-phone me-2 logo_color"></i> +95 9 123 456 789
-          </li>
-          <li class="mb-2">
-            <i class="fa-solid fa-envelope me-2 logo_color"></i> support@lipstickshop.com
-          </li>
-          <li class="mb-2">
-            <i class="fa-solid fa-clock me-2 logo_color"></i> Daily: 9:00AM- 8:00 PM
-          </li>
-        </ul>
-      </div>
-
-    </div>
-
-    <hr class="border-secondary my-4">
-
-    <div class="d-flex flex-column md:flex-row justify-content-between align-items-center small text-secondary">
-      <p class="mb-2 mb-md-0">&copy; 2026 <span class="logo_color fw-bold">LipStick</span>. All rights reserved.</p>
-      <p class="mb-0">Fast Delivery • 24/7 Support • Student Discounts</p>
     </div>
   </div>
-</footer>
-<!-- end footer -->
+  <!-- end service  -->
+  <!--Start Featured Collection -->
+
+  <div class="container my-6 lg:pt-12 mb-12">
+    <div class="text-center">
+      <h2 class="fw-bold text-uppercase">Featured <span class="logo_color">Collection</span></h2>
+      <div class="title_underline"></div>
+      <p>Discover our latest deals and discounts just for you.</p>
+    </div>
+    <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4">
+      <div class="col mb-5">
+        <div class="card shadow" style="width: 18rem;">
+          <div class="card-body position-relative">
+            <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
+            <img src="images/3ce_shy.jpg" class="card-img" alt="...">
+            <h5 class="mt-2 mb-0">3CE glow LipStick-SHY</h5>
+            <div class="d-inline icon_color">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p> <span>Price: </span>50000 K</p>
+          </div>
+        </div>
+      </div>
+      <div class="col mb-5 ">
+        <div class="card shadow" style="width: 18rem;">
+          <div class="card-body position-relative">
+            <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
+            <img src="images/R_grapeBomb_21.jpg" class="card-img" alt="...">
+            <h5 class="mt-2 mb-0">Image within the body</h5>
+            <div class="d-inline icon_color">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p> <span>Price: </span>50000 K</p>
+          </div>
+        </div>
+      </div>
+      <div class="col mb-5 ">
+        <div class="card shadow" style="width: 18rem;">
+          <div class="card-body position-relative">
+            <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
+            <img src="images/novo_Lipmud_214.jpeg" class="card-img" alt="...">
+            <h5 class="mt-2 mb-0">Image within the body</h5>
+            <div class="d-inline icon_color">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p> <span>Price: </span>50000 K</p>
+          </div>
+        </div>
+      </div>
+      <div class="col mb-5 ">
+        <div class="card shadow" style="width: 18rem;">
+          <div class="card-body position-relative">
+            <span class="badge theme-danger position-absolute top-0 start-0 m-3">BESTSELLER</span>
+            <img src="images/bellakiss2.jpg" class="card-img" alt="...">
+            <h5 class="mt-2 mb-0">Image within the body</h5>
+            <div class="d-inline icon_color">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p> <span>Price: </span>50000 K</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Feature Collection  -->
+  <!-- start footer -->
+  <footer class="footer bg-black fg-white w-100 pt-10 pb-6">
+    <div class="container">
+      <div class="row">
+
+        <!-- Brand / About -->
+        <div class="col-12 md:col-4 mb-4 ">
+          <a href="#" class="d-inline-block mb-3">
+            <img src="images/logo.png" alt="LipStick Logo" width="100" height="80">
+          </a>
+          <p class="text-secondary small">
+            Beauty made affordable. Discover trending lip shades from Bella, 3CE, Hearty Heart, Novo, and
+            Romand.
+          </p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="https://www.facebook.com/share/1AP6fSwPP9/" target="_blank" class="social_icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social_icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social_icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://t.me/Yuyunwe66" class="social_icon" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-6 md:col-2 mb-4">
+          <h5 class="fw-bold text-uppercase mb-3 logo_color">Quick Links</h5>
+          <ul class="list-unstyled footer_links">
+            <li class="mb-2"><a href="index.html" class="text-decoration-none fg-white">Home</a></li>
+            <li class="mb-2 "><a href="shop.html" class="text-decoration-none fg-white">Shop</a></li>
+            <li class="mb-2"><a href="promotion.html" class="text-decoration-none fg-white">Promotion</a></li>
+            <li class="mb-2"><a href="aboutus.html" class="text-decoration-none fg-white">About Us</a></li>
+            <li class="mb-2"><a href="contact.html" class="text-decoration-none fg-white">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="col-6 md:col-3 mb-4">
+          <h5 class="fw-bold text-uppercase mb-3 logo_color">Categories</h5>
+          <ul class="list-unstyled footer_links">
+            <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Bella</a></li>
+            <li class="mb-2"><a href="#" class="text-decoration-none fg-white">3CE</a></li>
+            <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Hearty Heart</a></li>
+            <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Novo</a></li>
+            <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Romand</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-6 md:col-3 mb-4">
+          <h5 class="fw-bold text-uppercase mb-3 logo_color">Contact Us</h5>
+          <ul class="list-unstyled  ">
+            <li class="mb-2">
+              <i class="fa-solid fa-location-dot me-2 logo_color"></i> Hinthada, Myanmar
+            </li>
+            <li class="mb-2">
+              <a href="tel:09686834913" class="text-decoration-none fg-white"><i
+                  class="fa-solid fa-phone me-2 logo_color"></i>+95 9 686834913</a>
+            </li>
+            <li class="mb-2">
+              <a href="mailto:ymin49824@gmail.com" class="text-decoration-none fg-white"><i
+                  class="fa-solid fa-envelope me-2 logo_color"></i> lipstickshop@gmail.com</a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary my-4">
+
+      <div class=" text-secondary">
+        <p class="mb-2 text-center">&copy; 2026 <span class="logo_color fw-bold">LipStick</span>. All rights
+          reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- end footer -->
+
 </body>
 
 </html>

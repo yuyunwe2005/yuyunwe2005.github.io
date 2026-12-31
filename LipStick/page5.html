@@ -20,65 +20,72 @@
 
 <body>
     <!--start nav  -->
-    <nav class="navbar lg:navbar-expand bg-1 shadow">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <img src="images/logo.png" alt="" width="90" height="60" class="ms-10">
-            </a>
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
-                aria-controls="navbarDrawer" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
-            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
-                <div class="drawer-header">
-                    <h5 class="drawer-title" id="navbarDrawerLabel">LipStick</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-                </div>
-                <div class="drawer-body mb-2 md:mb-0">
-                    <ul class="nav navbar-nav me-auto nav_ul">
-                        <li class="nav-item">
-                            <a class="nav-link  fw-bold " aria-current="page" href="#">Home</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <button class="nav-link fw-bold " type="button" data-bs-toggle="menu" aria-expanded="false">
-                                Categories
-                                <i class="fa-solid fa-chevron-down"></i>
-                            </button>
-                            <div class="menu">
-                                <a class="menu-item" href="#">Bella</a>
-                                <a class="menu-item" href="#">3CE</a>
-                                <a class="menu-item" href="#">Hearty Heart</a>
-                                <a class="menu-item" href="#">Novo</a>
-                                <a class="menu-item" href="#">Romand</a>
-                            </div>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " href="#">Shop</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " aria-disabled="true">Promotion</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " href="#">About us</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " href="#">Contact</a>
-                        </li>
-                    </ul>
-                    <div>
-                        <button type="button" class="btn-solid rounded-circle heart me-5">
-                            <i class="fa-solid fa-heart nav_icon"></i>
-                        </button>
-                        <button type="button" class="btn-solid rounded-circle heart me-10">
-                            <i class="fa-solid fa-cart-shopping nav_icon"></i>
-                        </button>
-                    </div>
-                </div>
-            </dialog>
+  <nav class="navbar lg:navbar-expand bg-1 shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="images/logo.png" alt="" width="90" height="60" class="ms-10">
+      </a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+        aria-controls="navbarDrawer" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarDrawerLabel">LipStick</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
         </div>
-    </nav>
-    <!-- end nav  -->
+        <div class="drawer-body mb-2 md:mb-0">
+          <ul class="nav navbar-nav me-auto nav_ul">
+            <li class="nav-item nav_hover">
+              <a class="nav-link  fw-bold " aria-current="page" href="#">Home</a>
+            </li>
+
+            <li class="nav-item nav_hover">
+              <button class="nav-link fw-bold " type="button" data-bs-toggle="menu" aria-expanded="false">
+                Categories
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="menu">
+                <a class="menu-item" href="#">Bella</a>
+                <a class="menu-item" href="#">3CE</a>
+                <a class="menu-item" href="#">Hearty Heart</a>
+                <a class="menu-item" href="#">Novo</a>
+                <a class="menu-item" href="#">Romand</a>
+              </div>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold page_active" href="#">Shop</a>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold " href="promotion.html">Promotion</a>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold " href="aboutus.html">About us</a>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold " href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <div>
+            <button type="button" class="btn-solid rounded-circle heart me-5 position-relative">
+              <a href="" class=""><i class="fa-solid fa-heart nav_icon"></i>
+                <span class="position-absolute top-0 start-100 translate-middle
+                              badge rounded-pill theme-danger">1</span>
+              </a>
+            </button>
+            <button type="button" class="btn-solid rounded-circle heart me-10 position-relative">
+              <a href=""><i class="fa-solid fa-cart-shopping nav_icon"></i>
+                <span class="position-absolute top-0 start-100 translate-middle
+                              badge rounded-pill theme-danger">0</span>
+              </a>
+            </button>
+          </div>
+
+        </div>
+      </dialog>
+    </div>
+  </nav>
+  <!-- end nav  -->
     <!-- Shop All  -->
     <div class="container my-6 lg:pt-12">
         <div class="">
@@ -94,7 +101,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_bestEver.jpg" class="card-img" alt="...">
+                        <img src="images/R_musky_03.jpg" class="card-img" alt="...">
                         <h5 class="mt-2 mb-0">3CE Velvet tint plush - <span class="logo_color">best ever</span></h5>
                         <div class="d-inline icon_color">
                             <i class="fa-solid fa-star"></i>
@@ -114,7 +121,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_Duskypink.avif" class="card-img" alt="...">
+                        <img src="images/R_currantJam_08.jpeg" class="card-img" alt="...">
                         <h5 class="mt-2 mb-0">3CE Velvet tint plush - <span class="logo_color">dusky pink</span></h5>
                         <div class="d-inline icon_color">
                             <i class="fa-solid fa-star"></i>
@@ -135,7 +142,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_silent_20.avif" class="card-img" alt="...">
+                        <img src="images/R_bibiCandy_05.jpeg" class="card-img" alt="...">
                         <h5 class="mt-2 mb-0">3CE Velvet tint plush - <span class="logo_color">silent</span></h5>
                         <div class="d-inline icon_color">
                             <i class="fa-solid fa-star"></i>
@@ -155,7 +162,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_speakUp_01.jpg" class="card-img" alt="...">
+                        <img src="images/R_radwood_04.jpeg" class="card-img" alt="...">
                         <h5 class="mt-2 mb-0">3CE Velvet tint plush- <span class="logo_color">speak up</span></h5>
                         <div class="d-inline icon_color">
                             <i class="fa-solid fa-star"></i>
@@ -178,7 +185,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_rawApple.jpg" class="card-img" alt="...">
+                        <img src="images/R_cherryBomb_07.jpg" class="card-img" alt="...">
                         <h5 class="mt-2 mb-6">Bella Let kiss matte Lipstick - <span class="logo_color">chilli</span>
                         </h5>
                         <div class="d-inline icon_color">
@@ -200,7 +207,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_weekend.jpg" class="card-img" alt="...">
+                        <img src="images/R_grapeBomb_21.jpeg" class="card-img" alt="...">
                         <h5 class="mt-2 mb-0">Bella Let kiss matte Lipstick - <span class="logo_color">fantasy</span>
                         </h5>
                         <div class="d-inline icon_color">
@@ -221,7 +228,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_shy.jpg" class="card-img" alt="...">
+                        <img src="images/R_darkCoconut_17.jpg" class="card-img" alt="...">
                         <h5 class="mt-2 mb-0">Bella Let kiss matte Lipstick - <span class="logo_color">my heart</span>
                         </h5>
                         <div class="d-inline icon_color">
@@ -243,7 +250,7 @@
                         <button class="btn position-absolute top-0 end-0 m-3 rounded-circle  btn_fav">
                             <i class="fa-solid fa-heart logo_color"></i>
                         </button>
-                        <img src="images/3ce_youth.jpg" class="card-img" alt="...">
+                        <img src="images/R_dotoriBomb_22.avif" class="card-img" alt="...">
                         <h5 class="mt-2 mb-0">Bella Let kiss matte Lipstick - <span class="logo_color">romance</span>
                         </h5>
                         <div class="d-inline icon_color">
@@ -274,9 +281,9 @@
             <li class="page-item ">
                 <a class="page-link rounded-circle ms-5" href="page2.html">2</a>
             </li>
-            <li class="page-item active"><a class="page-link rounded-circle ms-5" href="page3.html">3</a></li>
-            <li class="page-item"><a class="page-link rounded-circle ms-5" href="#">4</a></li>
-            <li class="page-item"><a class="page-link rounded-circle ms-5" href="#">5</a></li>
+            <li class="page-item "><a class="page-link rounded-circle ms-5" href="page3.html">3</a></li>
+            <li class="page-item"><a class="page-link rounded-circle ms-5" href="page4.html">4</a></li>
+            <li class="page-item active"><a class="page-link rounded-circle ms-5" href="page5.html">5</a></li>
             
         </ul>
     </nav>
