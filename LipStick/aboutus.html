@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>LipStick Online shop</title>
+  <link rel="icon" href="images/logo.png">
+
     <!-- css link  -->
     <link rel="stylesheet" href="css/style.css">
     <!-- bootstrap link  -->
@@ -20,72 +22,78 @@
 
 <body>
     <!--start nav  -->
-    <nav class="navbar lg:navbar-expand bg-1 shadow mb-12">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <img src="images/logo.png" alt="" width="90" height="60" class="ms-10">
-            </a>
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
-                aria-controls="navbarDrawer" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
-            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
-                <div class="drawer-header">
-                    <h5 class="drawer-title" id="navbarDrawerLabel">LipStick</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-                </div>
-                <div class="drawer-body mb-2 md:mb-0">
-                    <ul class="nav navbar-nav me-auto nav_ul">
-                        <li class="nav-item">
-                            <a class="nav-link  fw-bold " aria-current="page" href="#">Home</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <button class="nav-link fw-bold " type="button" data-bs-toggle="menu" aria-expanded="false">
-                                Categories
-                                <i class="fa-solid fa-chevron-down"></i>
-                            </button>
-                            <div class="menu">
-                                <a class="menu-item" href="#">Bella</a>
-                                <a class="menu-item" href="#">3CE</a>
-                                <a class="menu-item" href="#">Hearty Heart</a>
-                                <a class="menu-item" href="#">Novo</a>
-                                <a class="menu-item" href="#">Romand</a>
-                            </div>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " href="#">Shop</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " aria-disabled="true">Promotion</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " href="#">About us</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold " href="#">Contact</a>
-                        </li>
-                    </ul>
-                    <div>
-                        <button type="button" class="btn-solid rounded-circle heart me-5">
-                            <i class="fa-solid fa-heart nav_icon"></i>
-                        </button>
-                        <button type="button" class="btn-solid rounded-circle heart me-10">
-                            <i class="fa-solid fa-cart-shopping nav_icon"></i>
-                        </button>
-                    </div>
-                </div>
-            </dialog>
+    <nav class="navbar lg:navbar-expand bg-1 shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="images/logo.png" alt="" width="90" height="60" class="ms-10">
+      </a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+        aria-controls="navbarDrawer" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarDrawerLabel">LipStick</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
         </div>
-    </nav>
+        <div class="drawer-body mb-2 md:mb-0">
+          <ul class="nav navbar-nav me-auto nav_ul">
+            <li class="nav-item nav_hover">
+              <a class="nav-link  fw-bold " aria-current="page" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item nav_hover">
+              <button class="nav-link fw-bold " type="button" data-bs-toggle="menu" aria-expanded="false">
+                Categories
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="menu">
+                <a class="menu-item" href="shop.html">Bella</a>
+                <a class="menu-item" href="page2.html">3CE</a>
+                <a class="menu-item" href="page3.html">Hearty Heart</a>
+                <a class="menu-item" href="page4.html">Novo</a>
+                <a class="menu-item" href="page5.html">Romand</a>
+              </div>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold " href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold " href="promotion.html">Promotion</a>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold page_active" href="aboutus.html">About us</a>
+            </li>
+            <li class="nav-item nav_hover">
+              <a class="nav-link fw-bold " href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <div>
+            <button type="button" class="btn-solid rounded-circle heart me-5 position-relative">
+              <a href="" class=""><i class="fa-solid fa-heart nav_icon"></i>
+                <span class="position-absolute top-0 start-100 translate-middle
+                              badge rounded-pill theme-danger">1</span>
+              </a>
+            </button>
+            <button type="button" class="btn-solid rounded-circle heart me-10 position-relative">
+              <a href=""><i class="fa-solid fa-cart-shopping nav_icon"></i>
+                <span class="position-absolute top-0 start-100 translate-middle
+                              badge rounded-pill theme-danger">0</span>
+              </a>
+            </button>
+          </div>
+
+        </div>
+      </dialog>
+    </div>
+  </nav>
     <!-- end nav  -->
     <!-- stary service -->
 
         <div class="text-center mb-12 mt-7">
             <h2 class="fw-bold text-uppercase">About <span class="logo_color">US</span></h2>
             <div class="title_underline"></div>
-            <p>Discover the beauty of colors and express your unique style with our lipstick
-                collection.</p>
+            <p class="fs-lg">Beautiful lipsticks at good prices.Be pretty, be confident!</p>
         </div>
         <!-- our story -->
         <div class="story_bg">
@@ -189,12 +197,12 @@
                         Romand.
                     </p>
                     <div class="d-flex gap-3 mt-3">
-                        <a href="#" class="social_icon" aria-label="Facebook"><i
+                        <a href="https://www.facebook.com/share/1AP6fSwPP9/" target="_blank" class="social_icon" aria-label="Facebook"><i
                                 class="fa-brands fa-facebook-f"></i></a>
                         <a href="#" class="social_icon" aria-label="Instagram"><i
                                 class="fa-brands fa-instagram"></i></a>
                         <a href="#" class="social_icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-                        <a href="#" class="social_icon" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://t.me/Yuyunwe66" target="_blank" class="social_icon" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
                     </div>
                 </div>
 
@@ -202,11 +210,11 @@
                 <div class="col-6 md:col-2 mb-4">
                     <h5 class="fw-bold text-uppercase mb-3 logo_color">Quick Links</h5>
                     <ul class="list-unstyled footer_links">
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Home</a></li>
-                        <li class="mb-2 "><a href="#" class="text-decoration-none fg-white">Shop</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Promotion</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">About Us</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Contact</a></li>
+                        <li class="mb-2"><a href="index.html" class="text-decoration-none fg-white">Home</a></li>
+                        <li class="mb-2 "><a href="shop.html" class="text-decoration-none fg-white">Shop</a></li>
+                        <li class="mb-2"><a href="promotion.html" class="text-decoration-none fg-white">Promotion</a></li>
+                        <li class="mb-2"><a href="aboutus.html" class="text-decoration-none fg-white">About Us</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-decoration-none fg-white">Contact</a></li>
                     </ul>
                 </div>
 
@@ -214,11 +222,11 @@
                 <div class="col-6 md:col-3 mb-4">
                     <h5 class="fw-bold text-uppercase mb-3 logo_color">Categories</h5>
                     <ul class="list-unstyled footer_links">
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Bella</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">3CE</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Hearty Heart</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Novo</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none fg-white">Romand</a></li>
+                        <li class="mb-2"><a href="shop.html" class="text-decoration-none fg-white">Bella</a></li>
+                        <li class="mb-2"><a href="page2.html" class="text-decoration-none fg-white">3CE</a></li>
+                        <li class="mb-2"><a href="page3.html" class="text-decoration-none fg-white">Hearty Heart</a></li>
+                        <li class="mb-2"><a href="page4.html" class="text-decoration-none fg-white">Novo</a></li>
+                        <li class="mb-2"><a href="page5.html" class="text-decoration-none fg-white">Romand</a></li>
                     </ul>
                 </div>
 

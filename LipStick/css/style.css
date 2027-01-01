@@ -180,6 +180,54 @@
 .Hc4_color{
     background-color: #ab0409;
 }
+.bella1_color{
+    background-color: #de172e;
+}
+.bella2_color{
+    background-color:#DE3163 ;
+}
+.bella3_color{
+    background-color:#f40000 ;
+}
+.bella4_color{
+    background-color:#E85D3F ;
+}
+.novolip1_color{
+    background-color: #b7645e;
+}
+.novolip2_color{
+    background-color: #a92a3c;
+}
+.novolip3_color{
+background-color: #5b111a;
+}
+.novolip4_color{
+background-color: #8a1a2a;
+}
+.Rjucy1_color{
+    background-color: #652e26;
+}
+.Rjucy2_color{
+    background-color:#97181a ;
+}
+.Rjucy3_color{
+    background-color: #c22c5e;
+}
+.Rjucy4_color{
+    background-color:#ab0409 ;
+}
+.Rvel1_color{
+    background-color:#ca436e ;
+}
+.Rvel2_color{
+    background-color: #a92a3c;
+}
+.Rvel3_color{
+    background-color:#8a3936 ;
+}
+.Rvel4_color{
+    background-color: #652e26;
+}
 /* End detail  */
 .deil_card:hover{
     transform: translateY(-10px);
