@@ -9,15 +9,21 @@
     color: #c00024;
 }
 /*start nav  */
+.nav_heart{
+    margin-left: 120px;
+}
 .heart{
     width: 40px;
     height: 40px;
+}
+.nav_il{
+    margin-left: 20px;
 }
 .nav_icon{
     color: #c00024;
 }
 .nav_ul{
-    margin-left: 90px;
+    margin-left: 130px;
 }
 .nav_hover:hover{
     border: 1px solid ;
